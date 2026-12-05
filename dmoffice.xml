@@ -26,6 +26,9 @@ Set DMOFFICE_MASTER_KEY to a long random value (e.g. openssl rand -hex 32) and k
   <Changes>[b]Updating[/b]
 Before a data change dmOffice checks the free space, makes its own encrypted backup of the databases (appdata/pre-update, removed after 14 days) and asks before big conversions (Administration, Updates). If there is not enough space nothing is changed and the page says how much is missing. A copy of the appdata folder before the update is still the best insurance. To go back: pin the previous image version (e.g. taloan/dmoffice:2.1.1; versions before 2.1.0 only as ghcr.io/taloan/dmoffice:2.0.2) and copy the databases from pre-update back into users. Details: https://github.com/Taloan/dmOffice/blob/master/docs/updating.md
 
+[b]2.2.2[/b]
+Bug fixes: security improvements, emergency access for accounts without login only with approval through administration, GateKeeper disabled by default, mail in dark mode readable, faster category counts, newsletter unsubscribe only for clear newsletters, gallery favorite star. Update the server first, then the Android app. Release notes: https://github.com/Taloan/dmOffice/releases/tag/v2.2.2
+
 [b]2.2.1[/b]
 Bug fixes: many remaining texts of the English interface translated, journal (video previews, voice recordings in a player), emergency access, external folders and SFTP, DMS file names after renamed roles, scan date of TIFF scans. Update the server first, then the Android app. Release notes: https://github.com/Taloan/dmOffice/releases/tag/v2.2.1
 
