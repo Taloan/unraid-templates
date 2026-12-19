@@ -17,11 +17,20 @@
   <Support>https://forums.unraid.net/topic/201365-support-taloan-dmoffice/</Support>
   <Project>https://github.com/Taloan/dmOffice</Project>
   <ReadMe>https://github.com/Taloan/dmOffice#readme</ReadMe>
-  <Overview>dmOffice is a self-hosted office suite in the browser: mail, calendar, contacts, tasks, notes and files. Mail has IMAP/SMTP with many accounts, a local copy with attachments, full-text search, rules, categories and a learning junk filter. Files come with previews, full-text search, recycle bin, previous versions, sharing with other users and by link, and editing of Word, Excel and PowerPoint documents in the browser through your own Collabora or ONLYOFFICE server.&#xD;
+  <Overview>Your free digital home on your own Unraid server: mail, calendar, contacts, tasks, notes, files, photos, documents and more in one container, with one encrypted database per user. Your data stays on your server.&#xD;
 &#xD;
-It ships its own CalDAV, CardDAV and WebDAV server with app passwords, so phones, Thunderbird and the Windows Explorer connect directly, and an Android app is available. Multiple users, every user database encrypted with SQLCipher, every stored file encrypted on its own, two-factor sign-in (TOTP), light and dark theme.&#xD;
+Highlights:&#xD;
+- Mail with any number of IMAP accounts, full-text search, rules and a learning junk filter. OpenPGP mails can be read and sent encrypted.&#xD;
+- Gallery with timeline, map, albums, RAW files and non-destructive photo editing.&#xD;
+- Documents: scan inbox with text recognition, document types and correspondents.&#xD;
+- Household budget and inventory, journal with book view, headlines from your own news feeds, music.&#xD;
+- Built-in CalDAV, CardDAV and WebDAV server with app passwords: phones, Thunderbird and Windows Explorer can connect directly.&#xD;
+- Android app with widgets, offline files and automatic photo upload.&#xD;
+- Multiple users, SQLCipher-encrypted databases, every stored file encrypted on its own, two-factor sign-in. German and English interface.&#xD;
 &#xD;
-Set DMOFFICE_MASTER_KEY to a long random value (e.g. openssl rand -hex 32) and keep it safe: without it the databases cannot be opened. The first visit of the web UI creates the admin account. For access from outside use HTTPS through your reverse proxy. More at https://dmoffice.de (German) and in the README on GitHub.</Overview>
+Setup: set DMOFFICE_MASTER_KEY to a long random value (e.g. openssl rand -hex 32) and keep it safe, because the databases can only be opened with it. The first visit of the web UI creates the admin account. For access from outside, use HTTPS through your reverse proxy.&#xD;
+&#xD;
+Website with guides: https://dmoffice.de/en/</Overview>
   <Category>Productivity: Cloud:</Category>
   <Changes>[b]Updating[/b]
 Before a data change dmOffice checks the free space, makes its own encrypted backup of the databases (appdata/pre-update, removed after 14 days) and asks before big conversions (Administration, Updates). If there is not enough space nothing is changed and the page says how much is missing. A copy of the appdata folder before the update is still the best insurance. To go back: pin the previous image version (e.g. taloan/dmoffice:2.1.1; versions before 2.1.0 only as ghcr.io/taloan/dmoffice:2.0.2) and copy the databases from pre-update back into users. Details: https://github.com/Taloan/dmOffice/blob/master/docs/updating.md
