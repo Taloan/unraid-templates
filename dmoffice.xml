@@ -17,20 +17,31 @@
   <Support>https://forums.unraid.net/topic/201365-support-taloan-dmoffice/</Support>
   <Project>https://github.com/Taloan/dmOffice</Project>
   <ReadMe>https://github.com/Taloan/dmOffice#readme</ReadMe>
-  <Overview>Your free digital home on your own Unraid server: mail, calendar, contacts, tasks, notes, files, photos, documents and more in one container, with one encrypted database per user. Your data stays on your server.&#xD;
+  <Overview>dmOffice is the most complete and feature-rich open-source all-in-one solution for your daily needs: email, calendar, contacts, tasks, notes, files, office documents, gallery, music, document management (DMS), household budget, inventory, journal, headlines, chat, vault and dashboard. Self-hosted server with Android app, or free Windows desktop application.&#xD;
 &#xD;
-Highlights:&#xD;
-- Mail with any number of IMAP accounts, full-text search, rules and a learning junk filter. OpenPGP mails can be read and sent encrypted.&#xD;
-- Gallery with timeline, map, albums, RAW files and non-destructive photo editing.&#xD;
-- Documents: scan inbox with text recognition, document types and correspondents.&#xD;
-- Household budget and inventory, journal with book view, headlines from your own news feeds, music.&#xD;
-- Built-in CalDAV, CardDAV and WebDAV server with app passwords: phones, Thunderbird and Windows Explorer can connect directly.&#xD;
-- Android app with widgets, offline files and automatic photo upload.&#xD;
-- Multiple users, SQLCipher-encrypted databases, every stored file encrypted on its own, two-factor sign-in. German and English interface.&#xD;
+Everything in one container, with one encrypted database per user. Your data stays on your server.&#xD;
+&#xD;
+Modules:&#xD;
+- Email: any number of IMAP accounts, full-text search, rules, learning categories, learning junk filter and OpenPGP.&#xD;
+- Calendar and contacts: several calendars, recurring events and reminders, with a built-in CalDAV/CardDAV server.&#xD;
+- Tasks, lists and notes: lists can be shared and tasks assigned.&#xD;
+- Files: full-text search, text recognition, previous versions, sharing with users and by link, built-in WebDAV server.&#xD;
+- Office documents: Word, Excel and PowerPoint files can be edited in the browser with your own Collabora or ONLYOFFICE server.&#xD;
+- Gallery and music: photos and videos with timeline, map, albums, RAW files and non-destructive editing, plus your music library.&#xD;
+- Document management (DMS): scan inbox with text recognition, document types and correspondents.&#xD;
+- Household budget and inventory: record expenses together and read receipts with text recognition.&#xD;
+- Journal: entries with mood, places and media in a book view.&#xD;
+- Headlines: your own news feeds in one place, sorted by your ratings.&#xD;
+- Chat: conversations and groups on your own server.&#xD;
+- Vault: a separately encrypted vault for every user.&#xD;
+- Dashboard: events, tasks, mail and photos on one page, from 18 kinds of widgets.&#xD;
+- Android app: widgets, offline files and automatic photo upload.&#xD;
+- Users and security: multiple users, SQLCipher-encrypted databases, every stored file encrypted on its own, two-factor sign-in (TOTP). English and German interface.&#xD;
 &#xD;
 Setup: set DMOFFICE_MASTER_KEY to a long random value (e.g. openssl rand -hex 32) and keep it safe, because the databases can only be opened with it. The first visit of the web UI creates the admin account. For access from outside, use HTTPS through your reverse proxy.&#xD;
 &#xD;
 Website with guides: https://dmoffice.de/en/</Overview>
+  <ExtraSearchTerms>dms document management paperless ocr scan archive correspondents mail email e-mail imap smtp mailclient webmail openpgp pgp spam junk calendar caldav contacts carddav addressbook tasks todo lists notes notebook files cloud webdav filesharing sharing versions office word excel powerpoint docx xlsx pptx onlyoffice collabora gallery photos pictures images videos raw exif timeline albums map music audio household budget finance expenses money receipts inventory journal diary headlines rss news feeds reader chat messenger vault encryption encrypted sqlcipher 2fa totp dashboard widgets groupware productivity selfhosted self-hosted android windows desktop</ExtraSearchTerms>
   <Category>Productivity: Cloud:</Category>
   <Changes>[b]Updating[/b]
 Before a data change dmOffice checks the free space, makes its own encrypted backup of the databases (appdata/pre-update, removed after 14 days) and asks before big conversions (Administration, Updates). If there is not enough space nothing is changed and the page says how much is missing. A copy of the appdata folder before the update is still the best insurance. To go back: pin the previous image version (e.g. taloan/dmoffice:2.1.1; versions before 2.1.0 only as ghcr.io/taloan/dmoffice:2.0.2) and copy the databases from pre-update back into users. Details: https://github.com/Taloan/dmOffice/blob/master/docs/updating.md
